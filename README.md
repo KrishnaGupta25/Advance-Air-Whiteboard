@@ -42,6 +42,23 @@ python main.py
 
 Make sure your webcam is available and not being used by another application.
 
+## Terminal Commands
+
+If you are running this project from the downloaded folder on Windows, use:
+
+```powershell
+cd C:\Users\krish\Downloads\AirDrawing-main\AirDrawing-main
+python main.py
+```
+
+If dependencies are not installed yet, run this first:
+
+```powershell
+pip install -r requirements.txt
+```
+
+To quit the app, press `q` in the app window.
+
 ## Hand Gestures
 
 | Gesture | Mode | What It Does |
